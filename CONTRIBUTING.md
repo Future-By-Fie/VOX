@@ -11,7 +11,7 @@ Thank you for your interest in Future-by-Fie. This is an early concept prototype
 
 ## Open-source license and contributions
 
-This repository is released under the [MIT License](./LICENSE). You may use, modify, redistribute and commercially use the code, provided you preserve the license and copyright notice.
+The source code in this repository is licensed under the [MIT License](./LICENSE). You may use, modify, redistribute and commercially use the code covered by that license, provided you preserve the license and copyright notice.
 
 By submitting a contribution, you agree to license that contribution under the same MIT terms, and confirm that you have the rights to submit it. Do not submit third-party code without compatible permission.
 
